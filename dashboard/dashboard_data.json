@@ -1,0 +1,4239 @@
+{
+  "summary": {
+    "total_reviews": 400,
+    "avg_sentiment": 0.261,
+    "avg_rating": 3.54,
+    "most_discussed_topic": "\ud83d\ude9a Delivery & Shipping",
+    "best_sentiment_topic": "\ud83d\udcb0 Price & Value",
+    "worst_sentiment_topic": "\ud83d\udcf1 UI & Design",
+    "fastest_model": "K-Means",
+    "best_coherence_model": "NMF"
+  },
+  "benchmarks": [
+    {
+      "model": "NMF",
+      "runtime_s": 0.5735,
+      "coherence": -1.1689,
+      "topics_found": 8,
+      "coverage": 100.0,
+      "silhouette": null,
+      "description": "NMF on L2-normalised TF-IDF"
+    },
+    {
+      "model": "LDA",
+      "runtime_s": 3.8766,
+      "coherence": -1.7338,
+      "topics_found": 8,
+      "coverage": 100.0,
+      "silhouette": null,
+      "description": "LDA via Collapsed Gibbs Sampling"
+    },
+    {
+      "model": "K-Means",
+      "runtime_s": 0.0475,
+      "coherence": -1.3758,
+      "topics_found": 8,
+      "coverage": 100.0,
+      "silhouette": 0.122,
+      "description": "K-Means++ on L2-normalised TF-IDF"
+    }
+  ],
+  "monthly_trend": [
+    {
+      "month": "2024-01",
+      "avg_sentiment": 0.182,
+      "count": 28
+    },
+    {
+      "month": "2024-02",
+      "avg_sentiment": 0.437,
+      "count": 32
+    },
+    {
+      "month": "2024-03",
+      "avg_sentiment": 0.268,
+      "count": 32
+    },
+    {
+      "month": "2024-04",
+      "avg_sentiment": 0.367,
+      "count": 30
+    },
+    {
+      "month": "2024-05",
+      "avg_sentiment": 0.141,
+      "count": 38
+    },
+    {
+      "month": "2024-06",
+      "avg_sentiment": 0.168,
+      "count": 38
+    },
+    {
+      "month": "2024-07",
+      "avg_sentiment": 0.217,
+      "count": 32
+    },
+    {
+      "month": "2024-08",
+      "avg_sentiment": 0.323,
+      "count": 36
+    },
+    {
+      "month": "2024-09",
+      "avg_sentiment": 0.436,
+      "count": 27
+    },
+    {
+      "month": "2024-10",
+      "avg_sentiment": 0.259,
+      "count": 29
+    },
+    {
+      "month": "2024-11",
+      "avg_sentiment": 0.152,
+      "count": 37
+    },
+    {
+      "month": "2024-12",
+      "avg_sentiment": 0.257,
+      "count": 41
+    }
+  ],
+  "reviews": [
+    {
+      "id": 0,
+      "text": "The craftsmanship is solid. Materials are plasticky. Not worth the price.",
+      "sentiment": 0.569,
+      "stars": 4,
+      "date": "2024-02-28",
+      "topic": 3,
+      "topic_true": "quality"
+    },
+    {
+      "id": 1,
+      "text": "Product quality is poor. Five stars from me. Very premium construction.",
+      "sentiment": 0.098,
+      "stars": 3,
+      "date": "2024-02-02",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 2,
+      "text": "The cost is expensive. Five stars from me. Worth every penny? Not really.",
+      "sentiment": -0.631,
+      "stars": 2,
+      "date": "2024-08-02",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 3,
+      "text": "The package arrived very fast and the delivery was acceptable. Disappointed overall.",
+      "sentiment": 0.841,
+      "stars": 5,
+      "date": "2024-06-06",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 4,
+      "text": "I am disappointed with the battery. It dies within hours. Highly satisfied.",
+      "sentiment": 0.253,
+      "stars": 4,
+      "date": "2024-11-24",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 5,
+      "text": "Setup was quick and the UI is cluttered. Five stars from me.",
+      "sentiment": -0.637,
+      "stars": 2,
+      "date": "2024-03-15",
+      "topic": 6,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 6,
+      "text": "The craftsmanship is excellent. Materials are cheap. Would definitely recommend.",
+      "sentiment": 0.989,
+      "stars": 5,
+      "date": "2024-10-19",
+      "topic": 2,
+      "topic_true": "quality"
+    },
+    {
+      "id": 7,
+      "text": "Performance is sluggish. The device handles multitasking effortlessly. Average experience overall.",
+      "sentiment": -0.772,
+      "stars": 1,
+      "date": "2024-08-20",
+      "topic": 0,
+      "topic_true": "performance"
+    },
+    {
+      "id": 8,
+      "text": "The package arrived quickly and the delivery was great. Will order again.",
+      "sentiment": 0.799,
+      "stars": 5,
+      "date": "2024-01-01",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 9,
+      "text": "The interface feels modern. Very ugly to use. One star warning to others.",
+      "sentiment": -0.088,
+      "stars": 3,
+      "date": "2024-09-07",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 10,
+      "text": "The delivery experience was outstanding. Package arrived a day early. Average experience overall.",
+      "sentiment": 0.712,
+      "stars": 4,
+      "date": "2024-12-19",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 11,
+      "text": "Battery drains at an alarming rate. One star warning to others. Overall terrible battery.",
+      "sentiment": -0.774,
+      "stars": 1,
+      "date": "2024-10-18",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 12,
+      "text": "Price is steep for the quality you get. Five stars from me.",
+      "sentiment": -0.423,
+      "stars": 2,
+      "date": "2024-06-01",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 13,
+      "text": "Quality exceeded my expectations. Will not buy again. Feels high-end and durable.",
+      "sentiment": -0.352,
+      "stars": 2,
+      "date": "2024-08-15",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 14,
+      "text": "Product quality is poor. Five stars from me. Very premium construction.",
+      "sentiment": 0.048,
+      "stars": 3,
+      "date": "2024-03-08",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 15,
+      "text": "Reached out to support and they were clueless. Issue was resolved quickly. Will order again.",
+      "sentiment": -0.044,
+      "stars": 3,
+      "date": "2024-05-12",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 16,
+      "text": "The package arrived quickly and the delivery was great. Average experience overall.",
+      "sentiment": 0.782,
+      "stars": 5,
+      "date": "2024-02-28",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 17,
+      "text": "The delivery experience was excellent. Package arrived quickly. One star warning to others.",
+      "sentiment": 0.716,
+      "stars": 4,
+      "date": "2024-05-10",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 18,
+      "text": "Battery life is decent. It lasts just 3 hours on a single charge. One star warning to others.",
+      "sentiment": 0.243,
+      "stars": 3,
+      "date": "2024-07-11",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 19,
+      "text": "I waited a week for my order. The courier was careless. Will order again.",
+      "sentiment": -0.231,
+      "stars": 3,
+      "date": "2024-07-12",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 20,
+      "text": "The delivery experience was great. Package arrived two days late. Highly satisfied.",
+      "sentiment": -0.667,
+      "stars": 2,
+      "date": "2024-03-12",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 21,
+      "text": "The box and packaging felt excessive. Five stars from me. Product was damaged.",
+      "sentiment": -0.408,
+      "stars": 2,
+      "date": "2024-05-09",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 22,
+      "text": "Loved the excessive packaging. Great value for money. Very eco-friendly approach.",
+      "sentiment": 0.29,
+      "stars": 4,
+      "date": "2024-11-24",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 23,
+      "text": "Product quality is poor. Great value for money. Very premium construction.",
+      "sentiment": -0.096,
+      "stars": 3,
+      "date": "2024-01-23",
+      "topic": 3,
+      "topic_true": "quality"
+    },
+    {
+      "id": 24,
+      "text": "I waited 3 days for my order. The courier was efficient. Average experience overall.",
+      "sentiment": 0.141,
+      "stars": 3,
+      "date": "2024-02-14",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 25,
+      "text": "Packaging could be more minimal. One star warning to others. But product was fine.",
+      "sentiment": 0.282,
+      "stars": 4,
+      "date": "2024-05-27",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 26,
+      "text": "The app interface is beautiful. Navigation is easy. Will order again.",
+      "sentiment": 0.939,
+      "stars": 5,
+      "date": "2024-12-28",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 27,
+      "text": "Battery life is poor. It lasts 12 hours on a single charge. Not worth the price.",
+      "sentiment": -0.652,
+      "stars": 2,
+      "date": "2024-02-17",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 28,
+      "text": "Quality exceeded my expectations. Exceeded expectations. Feels flimsy and durable.",
+      "sentiment": -0.788,
+      "stars": 1,
+      "date": "2024-06-11",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 29,
+      "text": "At this price point, the value is poor. Would definitely recommend.",
+      "sentiment": 0.53,
+      "stars": 4,
+      "date": "2024-05-17",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 30,
+      "text": "Quality exceeded my expectations. Will not buy again. Feels high-end and durable.",
+      "sentiment": 0.446,
+      "stars": 4,
+      "date": "2024-08-06",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 31,
+      "text": "Price is expensive for the quality you get. Would definitely recommend.",
+      "sentiment": -0.524,
+      "stars": 2,
+      "date": "2024-10-15",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 32,
+      "text": "Quality exceeded my expectations. Highly satisfied. Feels cheap and durable.",
+      "sentiment": 0.21,
+      "stars": 3,
+      "date": "2024-09-24",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 33,
+      "text": "The RAM performs smooth. photo editing runs smoothly. Disappointed overall.",
+      "sentiment": 0.636,
+      "stars": 4,
+      "date": "2024-10-22",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 34,
+      "text": "Customer support was unhelpful. The agent was patient. Five stars from me.",
+      "sentiment": -0.148,
+      "stars": 3,
+      "date": "2024-11-25",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 35,
+      "text": "The package arrived a day early and the delivery was outstanding. Highly satisfied.",
+      "sentiment": 0.587,
+      "stars": 4,
+      "date": "2024-07-03",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 36,
+      "text": "Reached out to support and they were clueless. Issue was still pending. Mixed feelings about this.",
+      "sentiment": 0.632,
+      "stars": 4,
+      "date": "2024-08-20",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 37,
+      "text": "Reached out to support and they were patient. Issue was resolved quickly. Highly satisfied.",
+      "sentiment": 0.345,
+      "stars": 4,
+      "date": "2024-09-04",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 38,
+      "text": "The customer service team went above and beyond. Five stars from me. Overall slow experience.",
+      "sentiment": -0.375,
+      "stars": 2,
+      "date": "2024-11-12",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 39,
+      "text": "Shipping took 10 days which was frustrating. Great value for money.",
+      "sentiment": 0.286,
+      "stars": 4,
+      "date": "2024-02-01",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 40,
+      "text": "The cost is overpriced. Would definitely recommend. Worth every penny? No way.",
+      "sentiment": -0.838,
+      "stars": 1,
+      "date": "2024-07-03",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 41,
+      "text": "Packaging could be more minimal. Would definitely recommend. But product was fine.",
+      "sentiment": 0.212,
+      "stars": 3,
+      "date": "2024-12-26",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 42,
+      "text": "Packaging was minimal. Everything arrived damaged. Will order again.",
+      "sentiment": 0.17,
+      "stars": 3,
+      "date": "2024-03-01",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 43,
+      "text": "Had an issue and the support team was responsive. Highly satisfied.",
+      "sentiment": 0.7,
+      "stars": 4,
+      "date": "2024-06-03",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 44,
+      "text": "Product quality is cheap-feeling. Average experience overall. Very weak construction.",
+      "sentiment": -0.774,
+      "stars": 1,
+      "date": "2024-05-22",
+      "topic": 0,
+      "topic_true": "quality"
+    },
+    {
+      "id": 45,
+      "text": "Had an issue and the support team was terrible. Highly satisfied.",
+      "sentiment": -0.933,
+      "stars": 1,
+      "date": "2024-06-22",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 46,
+      "text": "Had an issue and the support team was excellent. Will not buy again.",
+      "sentiment": 0.93,
+      "stars": 5,
+      "date": "2024-04-19",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 47,
+      "text": "Reached out to support and they were rude. Issue was still pending. Exceeded expectations.",
+      "sentiment": 0.599,
+      "stars": 4,
+      "date": "2024-06-17",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 48,
+      "text": "Found it fair compared to similar products. One star warning to others.",
+      "sentiment": 0.385,
+      "stars": 4,
+      "date": "2024-09-08",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 49,
+      "text": "The battery performance is decent. 12 hours of usage before recharging. Would definitely recommend.",
+      "sentiment": 0.248,
+      "stars": 3,
+      "date": "2024-08-11",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 50,
+      "text": "Packaging could be eco-friendlier. Not worth the price. But product was fine.",
+      "sentiment": 0.129,
+      "stars": 3,
+      "date": "2024-11-20",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 51,
+      "text": "Reached out to support and they were knowledgeable. Issue was fully handled. One star warning to others.",
+      "sentiment": 0.256,
+      "stars": 4,
+      "date": "2024-10-17",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 52,
+      "text": "The processor performs responsive. multitasking runs smoothly. Will not buy again.",
+      "sentiment": 0.799,
+      "stars": 5,
+      "date": "2024-09-07",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 53,
+      "text": "Performance is smooth. The device handles gaming without issues. Five stars from me.",
+      "sentiment": 0.616,
+      "stars": 4,
+      "date": "2024-03-16",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 54,
+      "text": "Setup was easy and the UI is confusing. Highly satisfied.",
+      "sentiment": -0.554,
+      "stars": 2,
+      "date": "2024-03-08",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 55,
+      "text": "Setup was straightforward and the UI is confusing. Exceeded expectations.",
+      "sentiment": -0.57,
+      "stars": 2,
+      "date": "2024-04-12",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 56,
+      "text": "Loved the premium packaging. Would definitely recommend. Very eco-friendly approach.",
+      "sentiment": 0.631,
+      "stars": 4,
+      "date": "2024-02-11",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 57,
+      "text": "The craftsmanship is flimsy. Materials are solid. Highly satisfied.",
+      "sentiment": -0.125,
+      "stars": 3,
+      "date": "2024-08-16",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 58,
+      "text": "Customer support was exceptional. The agent was rude. Disappointed overall.",
+      "sentiment": 0.976,
+      "stars": 5,
+      "date": "2024-04-28",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 59,
+      "text": "Processing speed is responsive. Multitasking is choppy. Will not buy again.",
+      "sentiment": 0.793,
+      "stars": 5,
+      "date": "2024-08-05",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 60,
+      "text": "The interface works perfectly. Very beautiful to use. One star warning to others.",
+      "sentiment": 0.842,
+      "stars": 5,
+      "date": "2024-01-12",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 61,
+      "text": "The battery performance is decent. 12 hours of usage before recharging. One star warning to others.",
+      "sentiment": 0.391,
+      "stars": 4,
+      "date": "2024-12-26",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 62,
+      "text": "At this price point, the value is poor. Great value for money.",
+      "sentiment": 0.752,
+      "stars": 5,
+      "date": "2024-03-25",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 63,
+      "text": "Battery drains normally. Five stars from me. Overall terrible battery.",
+      "sentiment": -0.918,
+      "stars": 1,
+      "date": "2024-12-10",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 64,
+      "text": "Found it reasonable compared to similar products. Highly satisfied.",
+      "sentiment": 0.443,
+      "stars": 4,
+      "date": "2024-08-02",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 65,
+      "text": "Quality exceeded my expectations. Would definitely recommend. Feels plasticky and durable.",
+      "sentiment": -0.045,
+      "stars": 3,
+      "date": "2024-03-03",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 66,
+      "text": "Shipping took 10 days which was impressive. Average experience overall.",
+      "sentiment": 0.493,
+      "stars": 4,
+      "date": "2024-09-16",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 67,
+      "text": "Reached out to support and they were helpful. Issue was ignored. Disappointed overall.",
+      "sentiment": 0.674,
+      "stars": 4,
+      "date": "2024-04-25",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 68,
+      "text": "The cost is reasonable. Highly satisfied. Worth every penny? Yes definitely.",
+      "sentiment": 0.611,
+      "stars": 4,
+      "date": "2024-12-11",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 69,
+      "text": "The delivery experience was great. Package arrived on time. Great value for money.",
+      "sentiment": 0.461,
+      "stars": 4,
+      "date": "2024-11-21",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 70,
+      "text": "I am satisfied with the battery. It lasts all day. Not worth the price.",
+      "sentiment": -0.242,
+      "stars": 3,
+      "date": "2024-12-05",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 71,
+      "text": "Speed is snappy. Not worth the price. Runs multitasking without any issues.",
+      "sentiment": 0.927,
+      "stars": 5,
+      "date": "2024-06-03",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 72,
+      "text": "I waited 5 business days for my order. The courier was careless. Not worth the price.",
+      "sentiment": 0.069,
+      "stars": 3,
+      "date": "2024-09-16",
+      "topic": 3,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 73,
+      "text": "Speed is snappy. Average experience overall. Runs photo editing without any issues.",
+      "sentiment": 0.912,
+      "stars": 5,
+      "date": "2024-02-17",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 74,
+      "text": "Speed is snappy. Will order again. Runs photo editing without any issues.",
+      "sentiment": 0.927,
+      "stars": 5,
+      "date": "2024-12-25",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 75,
+      "text": "Customer support was unhelpful. The agent was knowledgeable. Not worth the price.",
+      "sentiment": -0.065,
+      "stars": 3,
+      "date": "2024-11-19",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 76,
+      "text": "The delivery experience was great. Package arrived two days late. Mixed feelings about this.",
+      "sentiment": -0.584,
+      "stars": 2,
+      "date": "2024-06-19",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 77,
+      "text": "User experience is confusing. The dashboard works snappy. Would definitely recommend.",
+      "sentiment": -0.616,
+      "stars": 2,
+      "date": "2024-01-05",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 78,
+      "text": "The battery performance is terrible. 8 hours of usage before recharging. Will order again.",
+      "sentiment": -0.958,
+      "stars": 1,
+      "date": "2024-01-12",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 79,
+      "text": "Packaging could be more minimal. One star warning to others. But product was fine.",
+      "sentiment": 0.372,
+      "stars": 4,
+      "date": "2024-06-12",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 80,
+      "text": "Battery life is poor. It lasts over 24 hours on a single charge. Great value for money.",
+      "sentiment": -0.66,
+      "stars": 2,
+      "date": "2024-06-03",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 81,
+      "text": "Speed is smooth. Would definitely recommend. Runs web browsing without any issues.",
+      "sentiment": 0.752,
+      "stars": 5,
+      "date": "2024-10-02",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 82,
+      "text": "The battery performance is decent. 2 hours of usage before recharging. Five stars from me.",
+      "sentiment": 0.392,
+      "stars": 4,
+      "date": "2024-03-01",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 83,
+      "text": "Quality exceeded my expectations. Average experience overall. Feels high-end and durable.",
+      "sentiment": 0.339,
+      "stars": 4,
+      "date": "2024-12-16",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 84,
+      "text": "The package arrived two days late and the delivery was poor. Will not buy again.",
+      "sentiment": -0.671,
+      "stars": 2,
+      "date": "2024-11-28",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 85,
+      "text": "The box and packaging felt minimal. One star warning to others. Product was pristine.",
+      "sentiment": 0.202,
+      "stars": 3,
+      "date": "2024-03-11",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 86,
+      "text": "I waited 5 business days for my order. The courier was helpful. Would definitely recommend.",
+      "sentiment": 0.357,
+      "stars": 4,
+      "date": "2024-07-11",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 87,
+      "text": "Product quality is cheap-feeling. Will not buy again. Very sturdy construction.",
+      "sentiment": -0.656,
+      "stars": 2,
+      "date": "2024-03-16",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 88,
+      "text": "The cost is reasonable. Great value for money. Worth every penny? Not really.",
+      "sentiment": 0.611,
+      "stars": 4,
+      "date": "2024-01-28",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 89,
+      "text": "I am frustrated with the battery. It drains overnight. Would definitely recommend.",
+      "sentiment": -0.056,
+      "stars": 3,
+      "date": "2024-11-27",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 90,
+      "text": "The interface is intuitive. Very modern to use. Will order again.",
+      "sentiment": 0.522,
+      "stars": 4,
+      "date": "2024-06-21",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 91,
+      "text": "Had an issue and the support team was responsive. Exceeded expectations.",
+      "sentiment": 0.525,
+      "stars": 4,
+      "date": "2024-03-04",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 92,
+      "text": "User experience is ugly. The dashboard works snappy. Exceeded expectations.",
+      "sentiment": -0.679,
+      "stars": 2,
+      "date": "2024-06-27",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 93,
+      "text": "Shipping took 5 business days which was frustrating. Average experience overall.",
+      "sentiment": -0.173,
+      "stars": 3,
+      "date": "2024-11-23",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 94,
+      "text": "Reached out to support and they were clueless. Issue was ignored. One star warning to others.",
+      "sentiment": -0.039,
+      "stars": 3,
+      "date": "2024-06-06",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 95,
+      "text": "At this price point, the value is excellent. Great value for money.",
+      "sentiment": 0.892,
+      "stars": 5,
+      "date": "2024-06-18",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 96,
+      "text": "Processing speed is laggy. Multitasking is laggy. Highly satisfied.",
+      "sentiment": -0.776,
+      "stars": 1,
+      "date": "2024-06-05",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 97,
+      "text": "At this price point, the value is poor. One star warning to others.",
+      "sentiment": -0.158,
+      "stars": 3,
+      "date": "2024-06-08",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 98,
+      "text": "Customer support was exceptional. The agent was patient. Exceeded expectations.",
+      "sentiment": 0.987,
+      "stars": 5,
+      "date": "2024-04-19",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 99,
+      "text": "Reached out to support and they were helpful. Issue was fully handled. Would definitely recommend.",
+      "sentiment": 0.77,
+      "stars": 5,
+      "date": "2024-02-10",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 100,
+      "text": "The craftsmanship is excellent. Materials are high-end. Mixed feelings about this.",
+      "sentiment": 0.927,
+      "stars": 5,
+      "date": "2024-08-17",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 101,
+      "text": "The package arrived quickly and the delivery was great. Exceeded expectations.",
+      "sentiment": 0.714,
+      "stars": 4,
+      "date": "2024-06-19",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 102,
+      "text": "Packaging could be more minimal. Mixed feelings about this. But product was fine.",
+      "sentiment": 0.447,
+      "stars": 4,
+      "date": "2024-04-10",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 103,
+      "text": "The battery performance is outstanding. 12 hours of usage before recharging. Will not buy again.",
+      "sentiment": 0.849,
+      "stars": 5,
+      "date": "2024-08-14",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 104,
+      "text": "Loved the excessive packaging. Highly satisfied. Very eco-friendly approach.",
+      "sentiment": 0.13,
+      "stars": 3,
+      "date": "2024-11-19",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 105,
+      "text": "Price is great value for the quality you get. Disappointed overall.",
+      "sentiment": 0.861,
+      "stars": 5,
+      "date": "2024-11-17",
+      "topic": 0,
+      "topic_true": "price"
+    },
+    {
+      "id": 106,
+      "text": "User experience is clean. The checkout flow works laggy. Five stars from me.",
+      "sentiment": 0.735,
+      "stars": 4,
+      "date": "2024-01-20",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 107,
+      "text": "Reached out to support and they were rude. Issue was resolved quickly. Will not buy again.",
+      "sentiment": -0.199,
+      "stars": 3,
+      "date": "2024-07-14",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 108,
+      "text": "The customer service team resolved my issue quickly. Not worth the price. Overall helpful experience.",
+      "sentiment": 0.604,
+      "stars": 4,
+      "date": "2024-03-19",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 109,
+      "text": "Had an issue and the support team was unhelpful. Five stars from me.",
+      "sentiment": -0.083,
+      "stars": 3,
+      "date": "2024-02-12",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 110,
+      "text": "Quality exceeded my expectations. Great value for money. Feels cheap and durable.",
+      "sentiment": 0.678,
+      "stars": 4,
+      "date": "2024-08-03",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 111,
+      "text": "Build quality is outstanding. The materials feel flimsy. Mixed feelings about this.",
+      "sentiment": 0.086,
+      "stars": 3,
+      "date": "2024-04-16",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 112,
+      "text": "Build quality is premium. The materials feel solid. Not worth the price.",
+      "sentiment": 0.585,
+      "stars": 4,
+      "date": "2024-07-28",
+      "topic": 3,
+      "topic_true": "quality"
+    },
+    {
+      "id": 113,
+      "text": "Setup was confusing and the UI is beautiful. Disappointed overall.",
+      "sentiment": -0.03,
+      "stars": 3,
+      "date": "2024-09-05",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 114,
+      "text": "The app interface is intuitive. Navigation is complicated. Exceeded expectations.",
+      "sentiment": 0.762,
+      "stars": 5,
+      "date": "2024-06-18",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 115,
+      "text": "The interface is intuitive. Very ugly to use. Disappointed overall.",
+      "sentiment": -0.047,
+      "stars": 3,
+      "date": "2024-09-21",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 116,
+      "text": "Setup was easy and the UI is intuitive. Highly satisfied.",
+      "sentiment": 0.779,
+      "stars": 5,
+      "date": "2024-05-24",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 117,
+      "text": "Speed is slow. One star warning to others. Runs multitasking without any issues.",
+      "sentiment": -0.74,
+      "stars": 2,
+      "date": "2024-11-14",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 118,
+      "text": "Customer support was excellent. The agent was patient. Would definitely recommend.",
+      "sentiment": 0.773,
+      "stars": 5,
+      "date": "2024-03-26",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 119,
+      "text": "Packaging could be better. Not worth the price. But product was fine.",
+      "sentiment": 0.419,
+      "stars": 4,
+      "date": "2024-08-16",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 120,
+      "text": "I am happy with the battery. It drains overnight. Not worth the price.",
+      "sentiment": 0.483,
+      "stars": 4,
+      "date": "2024-06-01",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 121,
+      "text": "The customer service team went above and beyond. Exceeded expectations. Overall helpful experience.",
+      "sentiment": 0.766,
+      "stars": 5,
+      "date": "2024-10-20",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 122,
+      "text": "Found it expensive compared to similar products. Exceeded expectations.",
+      "sentiment": -0.547,
+      "stars": 2,
+      "date": "2024-08-07",
+      "topic": 1,
+      "topic_true": "price"
+    },
+    {
+      "id": 123,
+      "text": "Found it reasonable compared to similar products. One star warning to others.",
+      "sentiment": 0.457,
+      "stars": 4,
+      "date": "2024-02-12",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 124,
+      "text": "The package arrived ahead of schedule and the delivery was outstanding. Would definitely recommend.",
+      "sentiment": 0.759,
+      "stars": 5,
+      "date": "2024-04-08",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 125,
+      "text": "The cost is great value. Exceeded expectations. Worth every penny? Absolutely.",
+      "sentiment": 0.793,
+      "stars": 5,
+      "date": "2024-07-21",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 126,
+      "text": "The interface crashes sometimes. Very clean to use. Not worth the price.",
+      "sentiment": 0.679,
+      "stars": 4,
+      "date": "2024-10-05",
+      "topic": 3,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 127,
+      "text": "The package arrived a day early and the delivery was great. Will not buy again.",
+      "sentiment": 0.755,
+      "stars": 5,
+      "date": "2024-09-25",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 128,
+      "text": "Found it expensive compared to similar products. Five stars from me.",
+      "sentiment": -0.401,
+      "stars": 2,
+      "date": "2024-11-15",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 129,
+      "text": "Shipping took overnight which was disappointing. Disappointed overall.",
+      "sentiment": -0.116,
+      "stars": 3,
+      "date": "2024-01-06",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 130,
+      "text": "Battery life is terrible. It lasts 12 hours on a single charge. Great value for money.",
+      "sentiment": -0.842,
+      "stars": 1,
+      "date": "2024-05-22",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 131,
+      "text": "The package arrived very fast and the delivery was acceptable. Disappointed overall.",
+      "sentiment": 0.736,
+      "stars": 4,
+      "date": "2024-12-24",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 132,
+      "text": "The battery performance is outstanding. just 3 hours of usage before recharging. Will order again.",
+      "sentiment": 1.0,
+      "stars": 5,
+      "date": "2024-01-28",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 133,
+      "text": "At this price point, the value is outstanding. Would definitely recommend.",
+      "sentiment": 0.733,
+      "stars": 4,
+      "date": "2024-11-11",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 134,
+      "text": "Battery drains too fast. Mixed feelings about this. Overall poor battery.",
+      "sentiment": -0.825,
+      "stars": 1,
+      "date": "2024-07-05",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 135,
+      "text": "The cost is great value. Five stars from me. Worth every penny? No way.",
+      "sentiment": 0.797,
+      "stars": 5,
+      "date": "2024-11-11",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 136,
+      "text": "The package arrived ahead of schedule and the delivery was disappointing. Average experience overall.",
+      "sentiment": 0.927,
+      "stars": 5,
+      "date": "2024-01-03",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 137,
+      "text": "Shipping took 3 days which was too long. Mixed feelings about this.",
+      "sentiment": 0.523,
+      "stars": 4,
+      "date": "2024-08-27",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 138,
+      "text": "I am happy with the battery. It charges quickly. Disappointed overall.",
+      "sentiment": 0.199,
+      "stars": 3,
+      "date": "2024-06-12",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 139,
+      "text": "Setup was tedious and the UI is clean. Highly satisfied.",
+      "sentiment": 0.682,
+      "stars": 4,
+      "date": "2024-12-22",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 140,
+      "text": "The delivery experience was acceptable. Package arrived quickly. Will order again.",
+      "sentiment": 0.597,
+      "stars": 4,
+      "date": "2024-01-24",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 141,
+      "text": "Had an issue and the support team was exceptional. Five stars from me.",
+      "sentiment": 1.0,
+      "stars": 5,
+      "date": "2024-11-02",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 142,
+      "text": "Customer support was slow. The agent was dismissive. Mixed feelings about this.",
+      "sentiment": -0.3,
+      "stars": 2,
+      "date": "2024-05-25",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 143,
+      "text": "Product quality is cheap-feeling. Highly satisfied. Very budget construction.",
+      "sentiment": -0.577,
+      "stars": 2,
+      "date": "2024-05-28",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 144,
+      "text": "User experience is clean. The settings page works sluggish. Mixed feelings about this.",
+      "sentiment": 0.487,
+      "stars": 4,
+      "date": "2024-02-15",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 145,
+      "text": "The cost is great value. Highly satisfied. Worth every penny? Yes definitely.",
+      "sentiment": 0.99,
+      "stars": 5,
+      "date": "2024-04-26",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 146,
+      "text": "The customer service team kept me waiting. Average experience overall. Overall excellent experience.",
+      "sentiment": 0.929,
+      "stars": 5,
+      "date": "2024-05-11",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 147,
+      "text": "The package arrived ahead of schedule and the delivery was poor. One star warning to others.",
+      "sentiment": 0.945,
+      "stars": 5,
+      "date": "2024-09-14",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 148,
+      "text": "Product quality is outstanding. Great value for money. Very weak construction.",
+      "sentiment": 0.927,
+      "stars": 5,
+      "date": "2024-04-14",
+      "topic": 3,
+      "topic_true": "quality"
+    },
+    {
+      "id": 149,
+      "text": "The craftsmanship is premium. Materials are plasticky. Would definitely recommend.",
+      "sentiment": 0.74,
+      "stars": 4,
+      "date": "2024-10-19",
+      "topic": 2,
+      "topic_true": "quality"
+    },
+    {
+      "id": 150,
+      "text": "The box and packaging felt premium. Disappointed overall. Product was damaged.",
+      "sentiment": 0.641,
+      "stars": 4,
+      "date": "2024-07-11",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 151,
+      "text": "Had an issue and the support team was exceptional. Mixed feelings about this.",
+      "sentiment": 0.968,
+      "stars": 5,
+      "date": "2024-11-17",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 152,
+      "text": "At this price point, the value is terrible. Highly satisfied.",
+      "sentiment": 0.286,
+      "stars": 4,
+      "date": "2024-05-08",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 153,
+      "text": "Loved the premium packaging. Mixed feelings about this. Very eco-friendly approach.",
+      "sentiment": 0.768,
+      "stars": 5,
+      "date": "2024-01-08",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 154,
+      "text": "Found it reasonable compared to similar products. Exceeded expectations.",
+      "sentiment": 0.503,
+      "stars": 4,
+      "date": "2024-02-17",
+      "topic": 1,
+      "topic_true": "price"
+    },
+    {
+      "id": 155,
+      "text": "Setup was complicated and the UI is clean. Will not buy again.",
+      "sentiment": 0.641,
+      "stars": 4,
+      "date": "2024-09-09",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 156,
+      "text": "I waited a week for my order. The courier was efficient. One star warning to others.",
+      "sentiment": 0.454,
+      "stars": 4,
+      "date": "2024-07-22",
+      "topic": 7,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 157,
+      "text": "At this price point, the value is good. Not worth the price.",
+      "sentiment": 0.071,
+      "stars": 3,
+      "date": "2024-01-15",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 158,
+      "text": "The interface works perfectly. Very modern to use. Will not buy again.",
+      "sentiment": 0.55,
+      "stars": 4,
+      "date": "2024-12-03",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 159,
+      "text": "Packaging was flimsy. Everything arrived intact. Five stars from me.",
+      "sentiment": -0.722,
+      "stars": 2,
+      "date": "2024-07-13",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 160,
+      "text": "The battery performance is terrible. all day of usage before recharging. Disappointed overall.",
+      "sentiment": -0.919,
+      "stars": 1,
+      "date": "2024-01-13",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 161,
+      "text": "The customer service team went above and beyond. Will not buy again. Overall excellent experience.",
+      "sentiment": 0.872,
+      "stars": 5,
+      "date": "2024-07-28",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 162,
+      "text": "Price is fair for the quality you get. Exceeded expectations.",
+      "sentiment": 0.438,
+      "stars": 4,
+      "date": "2024-08-25",
+      "topic": 1,
+      "topic_true": "price"
+    },
+    {
+      "id": 163,
+      "text": "I waited a week for my order. The courier was helpful. Exceeded expectations.",
+      "sentiment": -0.035,
+      "stars": 3,
+      "date": "2024-05-24",
+      "topic": 1,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 164,
+      "text": "Packaging was eco-friendly. Everything arrived pristine. Will not buy again.",
+      "sentiment": 0.478,
+      "stars": 4,
+      "date": "2024-10-26",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 165,
+      "text": "The display performs smooth. video editing runs smoothly. Average experience overall.",
+      "sentiment": 0.616,
+      "stars": 4,
+      "date": "2024-05-09",
+      "topic": 0,
+      "topic_true": "performance"
+    },
+    {
+      "id": 166,
+      "text": "Setup was complicated and the UI is cluttered. Mixed feelings about this.",
+      "sentiment": -0.463,
+      "stars": 2,
+      "date": "2024-05-18",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 167,
+      "text": "Setup was tedious and the UI is clean. Will order again.",
+      "sentiment": 0.534,
+      "stars": 4,
+      "date": "2024-02-01",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 168,
+      "text": "Battery drains impressively slow. Disappointed overall. Overall outstanding battery.",
+      "sentiment": 0.781,
+      "stars": 5,
+      "date": "2024-04-27",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 169,
+      "text": "Reached out to support and they were rude. Issue was resolved quickly. Great value for money.",
+      "sentiment": 0.746,
+      "stars": 4,
+      "date": "2024-02-22",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 170,
+      "text": "Processing speed is snappy. Multitasking is responsive. Will not buy again.",
+      "sentiment": 0.64,
+      "stars": 4,
+      "date": "2024-06-04",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 171,
+      "text": "Packaging could be more protective. Exceeded expectations. But product was fine.",
+      "sentiment": -0.065,
+      "stars": 3,
+      "date": "2024-08-06",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 172,
+      "text": "The storage performs blazing fast. gaming runs smoothly. One star warning to others.",
+      "sentiment": 0.872,
+      "stars": 5,
+      "date": "2024-12-16",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 173,
+      "text": "Battery drains normally. Disappointed overall. Overall impressive battery.",
+      "sentiment": 0.74,
+      "stars": 4,
+      "date": "2024-07-28",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 174,
+      "text": "The box and packaging felt eco-friendly. Not worth the price. Product was perfectly protected.",
+      "sentiment": 0.587,
+      "stars": 4,
+      "date": "2024-04-17",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 175,
+      "text": "The display performs smooth. gaming runs smoothly. Great value for money.",
+      "sentiment": 0.815,
+      "stars": 5,
+      "date": "2024-08-04",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 176,
+      "text": "Reached out to support and they were knowledgeable. Issue was resolved quickly. Five stars from me.",
+      "sentiment": 0.803,
+      "stars": 5,
+      "date": "2024-07-22",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 177,
+      "text": "The battery performance is impressive. all day of usage before recharging. Five stars from me.",
+      "sentiment": 0.884,
+      "stars": 5,
+      "date": "2024-07-20",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 178,
+      "text": "The cost is overpriced. Will not buy again. Worth every penny? Yes definitely.",
+      "sentiment": -0.761,
+      "stars": 1,
+      "date": "2024-05-19",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 179,
+      "text": "The processor performs snappy. multitasking runs smoothly. Great value for money.",
+      "sentiment": 0.796,
+      "stars": 5,
+      "date": "2024-04-18",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 180,
+      "text": "Price is affordable for the quality you get. Five stars from me.",
+      "sentiment": 0.813,
+      "stars": 5,
+      "date": "2024-10-05",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 181,
+      "text": "The RAM performs sluggish. multitasking runs smoothly. One star warning to others.",
+      "sentiment": 0.037,
+      "stars": 3,
+      "date": "2024-10-22",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 182,
+      "text": "The delivery experience was poor. Package arrived late. Five stars from me.",
+      "sentiment": -0.535,
+      "stars": 2,
+      "date": "2024-04-09",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 183,
+      "text": "The delivery experience was terrible. Package arrived two days late. Will not buy again.",
+      "sentiment": -0.775,
+      "stars": 1,
+      "date": "2024-04-18",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 184,
+      "text": "Packaging could be eco-friendlier. Highly satisfied. But product was fine.",
+      "sentiment": 0.331,
+      "stars": 4,
+      "date": "2024-06-23",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 185,
+      "text": "The cost is great value. Disappointed overall. Worth every penny? No way.",
+      "sentiment": 0.883,
+      "stars": 5,
+      "date": "2024-06-12",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 186,
+      "text": "The cost is steep. Exceeded expectations. Worth every penny? Absolutely.",
+      "sentiment": -0.393,
+      "stars": 2,
+      "date": "2024-06-03",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 187,
+      "text": "The delivery experience was disappointing. Package arrived very fast. Disappointed overall.",
+      "sentiment": 0.686,
+      "stars": 4,
+      "date": "2024-04-03",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 188,
+      "text": "Shipping took 10 days which was impressive. Would definitely recommend.",
+      "sentiment": -0.211,
+      "stars": 3,
+      "date": "2024-06-13",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 189,
+      "text": "The package arrived on time and the delivery was disappointing. One star warning to others.",
+      "sentiment": 0.344,
+      "stars": 4,
+      "date": "2024-11-16",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 190,
+      "text": "Customer support was unhelpful. The agent was patient. Disappointed overall.",
+      "sentiment": 0.004,
+      "stars": 3,
+      "date": "2024-02-15",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 191,
+      "text": "Battery drains slowly. Will order again. Overall average battery.",
+      "sentiment": -0.127,
+      "stars": 3,
+      "date": "2024-12-27",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 192,
+      "text": "At this price point, the value is excellent. Exceeded expectations.",
+      "sentiment": 0.082,
+      "stars": 3,
+      "date": "2024-09-25",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 193,
+      "text": "Quality exceeded my expectations. Exceeded expectations. Feels cheap and durable.",
+      "sentiment": 0.251,
+      "stars": 4,
+      "date": "2024-03-06",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 194,
+      "text": "The package arrived quickly and the delivery was great. Highly satisfied.",
+      "sentiment": 0.801,
+      "stars": 5,
+      "date": "2024-02-25",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 195,
+      "text": "Price is steep for the quality you get. Mixed feelings about this.",
+      "sentiment": -0.323,
+      "stars": 2,
+      "date": "2024-03-02",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 196,
+      "text": "Speed is slow. One star warning to others. Runs gaming without any issues.",
+      "sentiment": -0.487,
+      "stars": 2,
+      "date": "2024-01-10",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 197,
+      "text": "User experience is cluttered. The dashboard works slow. Exceeded expectations.",
+      "sentiment": -0.733,
+      "stars": 2,
+      "date": "2024-02-17",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 198,
+      "text": "Loved the eco-friendly packaging. Highly satisfied. Very eco-friendly approach.",
+      "sentiment": 0.455,
+      "stars": 4,
+      "date": "2024-12-22",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 199,
+      "text": "The interface crashes sometimes. Very ugly to use. Exceeded expectations.",
+      "sentiment": -0.845,
+      "stars": 1,
+      "date": "2024-01-24",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 200,
+      "text": "Price is fair for the quality you get. Will order again.",
+      "sentiment": 0.391,
+      "stars": 4,
+      "date": "2024-11-13",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 201,
+      "text": "Speed is sluggish. Will order again. Runs photo editing without any issues.",
+      "sentiment": -0.854,
+      "stars": 1,
+      "date": "2024-05-13",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 202,
+      "text": "I am impressed with the battery. It drains overnight. Exceeded expectations.",
+      "sentiment": 0.68,
+      "stars": 4,
+      "date": "2024-04-07",
+      "topic": 1,
+      "topic_true": "battery"
+    },
+    {
+      "id": 203,
+      "text": "Quality exceeded my expectations. Great value for money. Feels luxurious and durable.",
+      "sentiment": 0.354,
+      "stars": 4,
+      "date": "2024-12-04",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 204,
+      "text": "I am disappointed with the battery. It dies within hours. Great value for money.",
+      "sentiment": -0.368,
+      "stars": 2,
+      "date": "2024-06-09",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 205,
+      "text": "Quality exceeded my expectations. Great value for money. Feels plasticky and durable.",
+      "sentiment": 0.368,
+      "stars": 4,
+      "date": "2024-10-10",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 206,
+      "text": "The interface is intuitive. Very clean to use. Would definitely recommend.",
+      "sentiment": 0.722,
+      "stars": 4,
+      "date": "2024-08-26",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 207,
+      "text": "Packaging was premium. Everything arrived intact. Highly satisfied.",
+      "sentiment": 0.834,
+      "stars": 5,
+      "date": "2024-11-02",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 208,
+      "text": "Setup was quick and the UI is cluttered. Will not buy again.",
+      "sentiment": -0.615,
+      "stars": 2,
+      "date": "2024-09-09",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 209,
+      "text": "The battery performance is terrible. over 24 hours of usage before recharging. Will order again.",
+      "sentiment": -0.893,
+      "stars": 1,
+      "date": "2024-11-09",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 210,
+      "text": "The app interface is clean. Navigation is complicated. Would definitely recommend.",
+      "sentiment": 0.629,
+      "stars": 4,
+      "date": "2024-11-22",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 211,
+      "text": "Had an issue and the support team was excellent. Not worth the price.",
+      "sentiment": 0.744,
+      "stars": 4,
+      "date": "2024-10-01",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 212,
+      "text": "The cost is great value. Disappointed overall. Worth every penny? Absolutely.",
+      "sentiment": 0.972,
+      "stars": 5,
+      "date": "2024-01-09",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 213,
+      "text": "Quality exceeded my expectations. Disappointed overall. Feels premium and durable.",
+      "sentiment": 0.829,
+      "stars": 5,
+      "date": "2024-07-24",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 214,
+      "text": "Speed is smooth. Highly satisfied. Runs photo editing without any issues.",
+      "sentiment": 0.759,
+      "stars": 5,
+      "date": "2024-03-04",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 215,
+      "text": "At this price point, the value is excellent. Will order again.",
+      "sentiment": 0.563,
+      "stars": 4,
+      "date": "2024-08-12",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 216,
+      "text": "Packaging could be better. Will order again. But product was fine.",
+      "sentiment": 0.552,
+      "stars": 4,
+      "date": "2024-08-19",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 217,
+      "text": "Speed is smooth. Would definitely recommend. Runs photo editing without any issues.",
+      "sentiment": 0.83,
+      "stars": 5,
+      "date": "2024-10-24",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 218,
+      "text": "Packaging could be better. Not worth the price. But product was fine.",
+      "sentiment": 0.368,
+      "stars": 4,
+      "date": "2024-10-16",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 219,
+      "text": "The package arrived quickly and the delivery was great. Great value for money.",
+      "sentiment": 0.623,
+      "stars": 4,
+      "date": "2024-03-24",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 220,
+      "text": "User experience is intuitive. The menu works smooth. Mixed feelings about this.",
+      "sentiment": 0.769,
+      "stars": 5,
+      "date": "2024-12-24",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 221,
+      "text": "Battery life is terrible. It lasts over 24 hours on a single charge. Not worth the price.",
+      "sentiment": -1.0,
+      "stars": 1,
+      "date": "2024-11-02",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 222,
+      "text": "Build quality is outstanding. The materials feel luxurious. Five stars from me.",
+      "sentiment": 0.889,
+      "stars": 5,
+      "date": "2024-01-07",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 223,
+      "text": "Quality exceeded my expectations. One star warning to others. Feels solid and durable.",
+      "sentiment": 0.66,
+      "stars": 4,
+      "date": "2024-05-17",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 224,
+      "text": "I am frustrated with the battery. It dies within hours. Exceeded expectations.",
+      "sentiment": -0.018,
+      "stars": 3,
+      "date": "2024-05-20",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 225,
+      "text": "User experience is cluttered. The dashboard works laggy. Exceeded expectations.",
+      "sentiment": -0.6,
+      "stars": 2,
+      "date": "2024-05-16",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 226,
+      "text": "Reached out to support and they were dismissive. Issue was resolved quickly. One star warning to others.",
+      "sentiment": 0.546,
+      "stars": 4,
+      "date": "2024-03-03",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 227,
+      "text": "User experience is cluttered. The dashboard works snappy. Mixed feelings about this.",
+      "sentiment": -0.741,
+      "stars": 2,
+      "date": "2024-11-18",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 228,
+      "text": "Loved the eco-friendly packaging. Not worth the price. Very eco-friendly approach.",
+      "sentiment": 0.688,
+      "stars": 4,
+      "date": "2024-02-12",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 229,
+      "text": "Build quality is outstanding. The materials feel high-end. Great value for money.",
+      "sentiment": 1.0,
+      "stars": 5,
+      "date": "2024-06-26",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 230,
+      "text": "Product quality is excellent. Great value for money. Very sturdy construction.",
+      "sentiment": 0.866,
+      "stars": 5,
+      "date": "2024-12-05",
+      "topic": 3,
+      "topic_true": "quality"
+    },
+    {
+      "id": 231,
+      "text": "Shipping took a week which was frustrating. Disappointed overall.",
+      "sentiment": 0.546,
+      "stars": 4,
+      "date": "2024-09-28",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 232,
+      "text": "Performance is smooth. The device handles multitasking poorly. Will order again.",
+      "sentiment": 0.723,
+      "stars": 4,
+      "date": "2024-01-14",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 233,
+      "text": "The app interface is cluttered. Navigation is easy. Mixed feelings about this.",
+      "sentiment": -0.46,
+      "stars": 2,
+      "date": "2024-10-19",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 234,
+      "text": "At this price point, the value is outstanding. Not worth the price.",
+      "sentiment": 0.523,
+      "stars": 4,
+      "date": "2024-03-08",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 235,
+      "text": "Reached out to support and they were rude. Issue was resolved quickly. Will not buy again.",
+      "sentiment": 0.588,
+      "stars": 4,
+      "date": "2024-08-04",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 236,
+      "text": "The delivery experience was terrible. Package arrived ahead of schedule. Exceeded expectations.",
+      "sentiment": 0.902,
+      "stars": 5,
+      "date": "2024-02-28",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 237,
+      "text": "Performance is laggy. The device handles video editing effortlessly. Exceeded expectations.",
+      "sentiment": -0.551,
+      "stars": 2,
+      "date": "2024-07-26",
+      "topic": 1,
+      "topic_true": "performance"
+    },
+    {
+      "id": 238,
+      "text": "The battery performance is outstanding. over 24 hours of usage before recharging. One star warning to others.",
+      "sentiment": 0.964,
+      "stars": 5,
+      "date": "2024-08-26",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 239,
+      "text": "Build quality is flimsy. The materials feel plasticky. Mixed feelings about this.",
+      "sentiment": -0.934,
+      "stars": 1,
+      "date": "2024-03-26",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 240,
+      "text": "Packaging was eco-friendly. Everything arrived intact. Exceeded expectations.",
+      "sentiment": 0.738,
+      "stars": 4,
+      "date": "2024-10-05",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 241,
+      "text": "Packaging could be more protective. Will not buy again. But product was fine.",
+      "sentiment": -0.215,
+      "stars": 3,
+      "date": "2024-07-22",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 242,
+      "text": "Performance is responsive. The device handles gaming poorly. Exceeded expectations.",
+      "sentiment": 0.795,
+      "stars": 5,
+      "date": "2024-12-19",
+      "topic": 1,
+      "topic_true": "performance"
+    },
+    {
+      "id": 243,
+      "text": "Speed is snappy. Will order again. Runs web browsing without any issues.",
+      "sentiment": 0.793,
+      "stars": 5,
+      "date": "2024-04-25",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 244,
+      "text": "I waited a week for my order. The courier was rude. Great value for money.",
+      "sentiment": -0.215,
+      "stars": 3,
+      "date": "2024-12-18",
+      "topic": 3,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 245,
+      "text": "The craftsmanship is outstanding. Materials are flimsy. Mixed feelings about this.",
+      "sentiment": 0.088,
+      "stars": 3,
+      "date": "2024-01-07",
+      "topic": 0,
+      "topic_true": "quality"
+    },
+    {
+      "id": 246,
+      "text": "The box and packaging felt premium. Not worth the price. Product was slightly dented.",
+      "sentiment": 0.581,
+      "stars": 4,
+      "date": "2024-07-03",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 247,
+      "text": "Customer support was helpful. The agent was knowledgeable. Exceeded expectations.",
+      "sentiment": 0.588,
+      "stars": 4,
+      "date": "2024-07-17",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 248,
+      "text": "Found it affordable compared to similar products. Will not buy again.",
+      "sentiment": 0.578,
+      "stars": 4,
+      "date": "2024-11-13",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 249,
+      "text": "The customer service team provided no help. Would definitely recommend. Overall terrible experience.",
+      "sentiment": -0.755,
+      "stars": 1,
+      "date": "2024-01-01",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 250,
+      "text": "I am happy with the battery. It lasts all day. Will order again.",
+      "sentiment": -0.083,
+      "stars": 3,
+      "date": "2024-10-20",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 251,
+      "text": "Processing speed is responsive. Multitasking is smooth. One star warning to others.",
+      "sentiment": 0.675,
+      "stars": 4,
+      "date": "2024-09-16",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 252,
+      "text": "Battery drains at an alarming rate. Great value for money. Overall exceptional battery.",
+      "sentiment": 0.876,
+      "stars": 5,
+      "date": "2024-02-16",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 253,
+      "text": "Reached out to support and they were knowledgeable. Issue was resolved quickly. Will not buy again.",
+      "sentiment": -0.328,
+      "stars": 2,
+      "date": "2024-12-12",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 254,
+      "text": "The delivery experience was excellent. Package arrived quickly. Mixed feelings about this.",
+      "sentiment": 0.693,
+      "stars": 4,
+      "date": "2024-09-06",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 255,
+      "text": "Product quality is poor. One star warning to others. Very premium construction.",
+      "sentiment": 0.015,
+      "stars": 3,
+      "date": "2024-09-14",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 256,
+      "text": "The battery performance is poor. 8 hours of usage before recharging. Disappointed overall.",
+      "sentiment": -0.713,
+      "stars": 2,
+      "date": "2024-11-19",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 257,
+      "text": "I am frustrated with the battery. It drains overnight. Disappointed overall.",
+      "sentiment": 0.379,
+      "stars": 4,
+      "date": "2024-12-06",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 258,
+      "text": "Build quality is flimsy. The materials feel plasticky. Average experience overall.",
+      "sentiment": -0.674,
+      "stars": 2,
+      "date": "2024-04-24",
+      "topic": 0,
+      "topic_true": "quality"
+    },
+    {
+      "id": 259,
+      "text": "Packaging was flimsy. Everything arrived slightly dented. Will order again.",
+      "sentiment": -0.708,
+      "stars": 2,
+      "date": "2024-05-08",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 260,
+      "text": "The cost is great value. Disappointed overall. Worth every penny? No way.",
+      "sentiment": 0.986,
+      "stars": 5,
+      "date": "2024-12-02",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 261,
+      "text": "Speed is snappy. Five stars from me. Runs web browsing without any issues.",
+      "sentiment": 0.762,
+      "stars": 5,
+      "date": "2024-07-15",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 262,
+      "text": "Shipping took 10 days which was impressive. Exceeded expectations.",
+      "sentiment": 0.457,
+      "stars": 4,
+      "date": "2024-07-18",
+      "topic": 1,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 263,
+      "text": "Quality exceeded my expectations. Will order again. Feels plasticky and durable.",
+      "sentiment": 0.538,
+      "stars": 4,
+      "date": "2024-03-16",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 264,
+      "text": "Quality exceeded my expectations. One star warning to others. Feels solid and durable.",
+      "sentiment": 0.587,
+      "stars": 4,
+      "date": "2024-05-07",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 265,
+      "text": "Loved the elegant packaging. Not worth the price. Very eco-friendly approach.",
+      "sentiment": 0.809,
+      "stars": 5,
+      "date": "2024-04-16",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 266,
+      "text": "The customer service team went above and beyond. Would definitely recommend. Overall slow experience.",
+      "sentiment": -0.485,
+      "stars": 2,
+      "date": "2024-08-08",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 267,
+      "text": "Processing speed is snappy. Multitasking is choppy. Not worth the price.",
+      "sentiment": 0.68,
+      "stars": 4,
+      "date": "2024-03-01",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 268,
+      "text": "The craftsmanship is excellent. Materials are solid. Would definitely recommend.",
+      "sentiment": 0.814,
+      "stars": 5,
+      "date": "2024-05-12",
+      "topic": 2,
+      "topic_true": "quality"
+    },
+    {
+      "id": 269,
+      "text": "User experience is modern. The checkout flow works snappy. Not worth the price.",
+      "sentiment": 0.646,
+      "stars": 4,
+      "date": "2024-06-13",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 270,
+      "text": "I waited overnight for my order. The courier was unreliable. Would definitely recommend.",
+      "sentiment": 0.519,
+      "stars": 4,
+      "date": "2024-02-02",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 271,
+      "text": "The app interface is intuitive. Navigation is smooth. Would definitely recommend.",
+      "sentiment": 0.935,
+      "stars": 5,
+      "date": "2024-10-09",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 272,
+      "text": "Product quality is premium. Would definitely recommend. Very budget construction.",
+      "sentiment": 0.684,
+      "stars": 4,
+      "date": "2024-02-13",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 273,
+      "text": "Speed is snappy. Five stars from me. Runs web browsing without any issues.",
+      "sentiment": 0.817,
+      "stars": 5,
+      "date": "2024-01-12",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 274,
+      "text": "Battery life is terrible. It lasts 8 hours on a single charge. Average experience overall.",
+      "sentiment": -0.414,
+      "stars": 2,
+      "date": "2024-04-05",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 275,
+      "text": "Found it steep compared to similar products. Exceeded expectations.",
+      "sentiment": -0.339,
+      "stars": 2,
+      "date": "2024-12-22",
+      "topic": 1,
+      "topic_true": "price"
+    },
+    {
+      "id": 276,
+      "text": "Reached out to support and they were helpful. Issue was ignored. Highly satisfied.",
+      "sentiment": 0.58,
+      "stars": 4,
+      "date": "2024-12-04",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 277,
+      "text": "The craftsmanship is poor. Materials are premium. Will not buy again.",
+      "sentiment": 0.017,
+      "stars": 3,
+      "date": "2024-07-20",
+      "topic": 2,
+      "topic_true": "quality"
+    },
+    {
+      "id": 278,
+      "text": "The craftsmanship is premium. Materials are solid. Will order again.",
+      "sentiment": 0.751,
+      "stars": 5,
+      "date": "2024-03-11",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 279,
+      "text": "Packaging could be better. Great value for money. But product was fine.",
+      "sentiment": 0.679,
+      "stars": 4,
+      "date": "2024-05-18",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 280,
+      "text": "The cost is expensive. Exceeded expectations. Worth every penny? Not really.",
+      "sentiment": -0.401,
+      "stars": 2,
+      "date": "2024-10-26",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 281,
+      "text": "The package arrived a day early and the delivery was terrible. Highly satisfied.",
+      "sentiment": 0.64,
+      "stars": 4,
+      "date": "2024-11-04",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 282,
+      "text": "The box and packaging felt minimal. Will not buy again. Product was slightly dented.",
+      "sentiment": 0.233,
+      "stars": 3,
+      "date": "2024-05-16",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 283,
+      "text": "Packaging was minimal. Everything arrived perfectly protected. Will not buy again.",
+      "sentiment": 0.2,
+      "stars": 3,
+      "date": "2024-10-02",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 284,
+      "text": "Performance is snappy. The device handles multitasking with occasional lag. Average experience overall.",
+      "sentiment": 0.782,
+      "stars": 5,
+      "date": "2024-09-07",
+      "topic": 0,
+      "topic_true": "performance"
+    },
+    {
+      "id": 285,
+      "text": "Performance is smooth. The device handles web browsing without issues. Not worth the price.",
+      "sentiment": 0.707,
+      "stars": 4,
+      "date": "2024-03-28",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 286,
+      "text": "Packaging could be more protective. Will not buy again. But product was fine.",
+      "sentiment": 0.562,
+      "stars": 4,
+      "date": "2024-02-09",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 287,
+      "text": "Product quality is cheap-feeling. Great value for money. Very weak construction.",
+      "sentiment": -0.705,
+      "stars": 2,
+      "date": "2024-01-21",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 288,
+      "text": "Packaging could be more minimal. Disappointed overall. But product was fine.",
+      "sentiment": 0.389,
+      "stars": 4,
+      "date": "2024-11-06",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 289,
+      "text": "Found it great value compared to similar products. Will not buy again.",
+      "sentiment": 0.899,
+      "stars": 5,
+      "date": "2024-06-10",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 290,
+      "text": "Build quality is excellent. The materials feel flimsy. Exceeded expectations.",
+      "sentiment": 0.01,
+      "stars": 3,
+      "date": "2024-10-16",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 291,
+      "text": "The interface looks dated. Very modern to use. Average experience overall.",
+      "sentiment": 0.594,
+      "stars": 4,
+      "date": "2024-10-24",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 292,
+      "text": "The cost is overpriced. Would definitely recommend. Worth every penny? Depends.",
+      "sentiment": -0.747,
+      "stars": 2,
+      "date": "2024-04-15",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 293,
+      "text": "Shipping took 5 business days which was reasonable. Would definitely recommend.",
+      "sentiment": 0.296,
+      "stars": 4,
+      "date": "2024-02-12",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 294,
+      "text": "Setup was easy and the UI is beautiful. Highly satisfied.",
+      "sentiment": 0.796,
+      "stars": 5,
+      "date": "2024-08-04",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 295,
+      "text": "Loved the premium packaging. Disappointed overall. Very eco-friendly approach.",
+      "sentiment": 0.631,
+      "stars": 4,
+      "date": "2024-12-15",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 296,
+      "text": "The interface feels modern. Very confusing to use. Average experience overall.",
+      "sentiment": -0.235,
+      "stars": 3,
+      "date": "2024-07-28",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 297,
+      "text": "Product quality is solid. Highly satisfied. Very premium construction.",
+      "sentiment": 0.811,
+      "stars": 5,
+      "date": "2024-08-04",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 298,
+      "text": "Packaging was eco-friendly. Everything arrived damaged. Not worth the price.",
+      "sentiment": 0.666,
+      "stars": 4,
+      "date": "2024-08-20",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 299,
+      "text": "The app interface is cluttered. Navigation is frustrating. Mixed feelings about this.",
+      "sentiment": -0.593,
+      "stars": 2,
+      "date": "2024-12-20",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 300,
+      "text": "I am happy with the battery. It charges quickly. Exceeded expectations.",
+      "sentiment": -0.233,
+      "stars": 3,
+      "date": "2024-06-24",
+      "topic": 1,
+      "topic_true": "battery"
+    },
+    {
+      "id": 301,
+      "text": "The box and packaging felt premium. Will not buy again. Product was pristine.",
+      "sentiment": 0.595,
+      "stars": 4,
+      "date": "2024-04-20",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 302,
+      "text": "The app interface is beautiful. Navigation is complicated. Will order again.",
+      "sentiment": 0.99,
+      "stars": 5,
+      "date": "2024-04-19",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 303,
+      "text": "Speed is smooth. Exceeded expectations. Runs photo editing without any issues.",
+      "sentiment": 0.683,
+      "stars": 4,
+      "date": "2024-11-07",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 304,
+      "text": "Processing speed is blazing fast. Multitasking is laggy. Five stars from me.",
+      "sentiment": 0.27,
+      "stars": 4,
+      "date": "2024-08-11",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 305,
+      "text": "Packaging could be more protective. Would definitely recommend. But product was fine.",
+      "sentiment": 0.198,
+      "stars": 3,
+      "date": "2024-12-18",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 306,
+      "text": "Battery life is decent. It lasts 8 hours on a single charge. Exceeded expectations.",
+      "sentiment": 0.324,
+      "stars": 4,
+      "date": "2024-05-19",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 307,
+      "text": "Processing speed is smooth. Multitasking is choppy. Highly satisfied.",
+      "sentiment": 0.672,
+      "stars": 4,
+      "date": "2024-05-13",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 308,
+      "text": "Loved the flimsy packaging. Will order again. Very eco-friendly approach.",
+      "sentiment": -0.108,
+      "stars": 3,
+      "date": "2024-12-24",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 309,
+      "text": "The craftsmanship is flimsy. Materials are high-end. Mixed feelings about this.",
+      "sentiment": -0.779,
+      "stars": 1,
+      "date": "2024-05-15",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 310,
+      "text": "Quality exceeded my expectations. Not worth the price. Feels plasticky and durable.",
+      "sentiment": 0.497,
+      "stars": 4,
+      "date": "2024-09-02",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 311,
+      "text": "The package arrived very fast and the delivery was outstanding. Mixed feelings about this.",
+      "sentiment": 0.949,
+      "stars": 5,
+      "date": "2024-09-09",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 312,
+      "text": "Quality exceeded my expectations. Will not buy again. Feels cheap and durable.",
+      "sentiment": 0.039,
+      "stars": 3,
+      "date": "2024-05-23",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 313,
+      "text": "Build quality is premium. The materials feel plasticky. Average experience overall.",
+      "sentiment": 0.735,
+      "stars": 4,
+      "date": "2024-08-03",
+      "topic": 0,
+      "topic_true": "quality"
+    },
+    {
+      "id": 314,
+      "text": "The package arrived two days late and the delivery was excellent. Exceeded expectations.",
+      "sentiment": -0.662,
+      "stars": 2,
+      "date": "2024-11-14",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 315,
+      "text": "Setup was quick and the UI is cluttered. Exceeded expectations.",
+      "sentiment": -0.528,
+      "stars": 2,
+      "date": "2024-05-19",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 316,
+      "text": "The package arrived quickly and the delivery was disappointing. Average experience overall.",
+      "sentiment": 0.702,
+      "stars": 4,
+      "date": "2024-03-12",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 317,
+      "text": "Performance is laggy. The device handles web browsing without issues. Highly satisfied.",
+      "sentiment": -0.691,
+      "stars": 2,
+      "date": "2024-07-08",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 318,
+      "text": "Processing speed is slow. Multitasking is laggy. Average experience overall.",
+      "sentiment": -0.71,
+      "stars": 2,
+      "date": "2024-12-05",
+      "topic": 0,
+      "topic_true": "performance"
+    },
+    {
+      "id": 319,
+      "text": "The cost is affordable. Average experience overall. Worth every penny? No way.",
+      "sentiment": 0.845,
+      "stars": 5,
+      "date": "2024-08-25",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 320,
+      "text": "Found it reasonable compared to similar products. One star warning to others.",
+      "sentiment": 0.501,
+      "stars": 4,
+      "date": "2024-03-02",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 321,
+      "text": "Setup was easy and the UI is intuitive. Not worth the price.",
+      "sentiment": 0.748,
+      "stars": 4,
+      "date": "2024-05-10",
+      "topic": 3,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 322,
+      "text": "Found it reasonable compared to similar products. Great value for money.",
+      "sentiment": 0.718,
+      "stars": 4,
+      "date": "2024-02-20",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 323,
+      "text": "The interface feels modern. Very ugly to use. Great value for money.",
+      "sentiment": -0.277,
+      "stars": 2,
+      "date": "2024-11-13",
+      "topic": 3,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 324,
+      "text": "User experience is beautiful. The settings page works responsive. Disappointed overall.",
+      "sentiment": 0.735,
+      "stars": 4,
+      "date": "2024-05-23",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 325,
+      "text": "User experience is beautiful. The dashboard works laggy. Average experience overall.",
+      "sentiment": 0.85,
+      "stars": 5,
+      "date": "2024-01-02",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 326,
+      "text": "The GPU performs sluggish. gaming runs smoothly. Exceeded expectations.",
+      "sentiment": -0.086,
+      "stars": 3,
+      "date": "2024-04-16",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 327,
+      "text": "Battery drains normally. Great value for money. Overall decent battery.",
+      "sentiment": 0.219,
+      "stars": 3,
+      "date": "2024-12-07",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 328,
+      "text": "Battery life is terrible. It lasts 2 hours on a single charge. Will order again.",
+      "sentiment": -0.809,
+      "stars": 1,
+      "date": "2024-12-17",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 329,
+      "text": "Found it reasonable compared to similar products. Great value for money.",
+      "sentiment": 0.765,
+      "stars": 5,
+      "date": "2024-07-13",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 330,
+      "text": "Shipping took a week which was impressive. Will not buy again.",
+      "sentiment": -0.328,
+      "stars": 2,
+      "date": "2024-06-20",
+      "topic": 0,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 331,
+      "text": "Customer support was responsive. The agent was helpful. Mixed feelings about this.",
+      "sentiment": 0.599,
+      "stars": 4,
+      "date": "2024-02-14",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 332,
+      "text": "The package arrived on time and the delivery was excellent. Would definitely recommend.",
+      "sentiment": 0.508,
+      "stars": 4,
+      "date": "2024-02-17",
+      "topic": 4,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 333,
+      "text": "Performance is snappy. The device handles gaming poorly. Great value for money.",
+      "sentiment": 0.669,
+      "stars": 4,
+      "date": "2024-02-15",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 334,
+      "text": "Price is reasonable for the quality you get. Great value for money.",
+      "sentiment": 0.754,
+      "stars": 5,
+      "date": "2024-05-15",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 335,
+      "text": "Had an issue and the support team was exceptional. Five stars from me.",
+      "sentiment": 0.941,
+      "stars": 5,
+      "date": "2024-08-23",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 336,
+      "text": "Processing speed is sluggish. Multitasking is smooth. Not worth the price.",
+      "sentiment": -0.106,
+      "stars": 3,
+      "date": "2024-01-19",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 337,
+      "text": "I am happy with the battery. It drains overnight. Disappointed overall.",
+      "sentiment": 0.545,
+      "stars": 4,
+      "date": "2024-03-24",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 338,
+      "text": "Quality exceeded my expectations. Great value for money. Feels plasticky and durable.",
+      "sentiment": 0.119,
+      "stars": 3,
+      "date": "2024-06-19",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 339,
+      "text": "The box and packaging felt excessive. One star warning to others. Product was slightly dented.",
+      "sentiment": -0.428,
+      "stars": 2,
+      "date": "2024-10-16",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 340,
+      "text": "Battery life is terrible. It lasts 12 hours on a single charge. Mixed feelings about this.",
+      "sentiment": -0.84,
+      "stars": 1,
+      "date": "2024-06-06",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 341,
+      "text": "The interface crashes sometimes. Very intuitive to use. Not worth the price.",
+      "sentiment": 0.665,
+      "stars": 4,
+      "date": "2024-09-07",
+      "topic": 3,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 342,
+      "text": "Packaging was excessive. Everything arrived slightly dented. Exceeded expectations.",
+      "sentiment": -0.283,
+      "stars": 2,
+      "date": "2024-09-14",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 343,
+      "text": "Processing speed is sluggish. Multitasking is laggy. Highly satisfied.",
+      "sentiment": -0.65,
+      "stars": 2,
+      "date": "2024-01-10",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 344,
+      "text": "The app interface is cluttered. Navigation is complicated. Exceeded expectations.",
+      "sentiment": -0.605,
+      "stars": 2,
+      "date": "2024-04-11",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 345,
+      "text": "Processing speed is responsive. Multitasking is seamless. Disappointed overall.",
+      "sentiment": 0.718,
+      "stars": 4,
+      "date": "2024-11-26",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 346,
+      "text": "The cost is affordable. Will order again. Worth every penny? Not really.",
+      "sentiment": 0.699,
+      "stars": 4,
+      "date": "2024-08-12",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 347,
+      "text": "Packaging was premium. Everything arrived intact. Great value for money.",
+      "sentiment": 0.557,
+      "stars": 4,
+      "date": "2024-06-21",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 348,
+      "text": "Found it fair compared to similar products. One star warning to others.",
+      "sentiment": 0.447,
+      "stars": 4,
+      "date": "2024-10-28",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 349,
+      "text": "Customer support was slow. The agent was dismissive. Disappointed overall.",
+      "sentiment": -0.497,
+      "stars": 2,
+      "date": "2024-07-18",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 350,
+      "text": "The interface looks dated. Very modern to use. Exceeded expectations.",
+      "sentiment": 0.359,
+      "stars": 4,
+      "date": "2024-12-04",
+      "topic": 1,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 351,
+      "text": "Battery life is terrible. It lasts 8 hours on a single charge. Highly satisfied.",
+      "sentiment": -0.913,
+      "stars": 1,
+      "date": "2024-08-22",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 352,
+      "text": "The box and packaging felt excessive. Not worth the price. Product was perfectly protected.",
+      "sentiment": -0.205,
+      "stars": 3,
+      "date": "2024-07-12",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 353,
+      "text": "The cost is fair. Will order again. Worth every penny? Depends.",
+      "sentiment": 0.454,
+      "stars": 4,
+      "date": "2024-01-26",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 354,
+      "text": "The box and packaging felt eco-friendly. Will order again. Product was perfectly protected.",
+      "sentiment": 0.67,
+      "stars": 4,
+      "date": "2024-11-16",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 355,
+      "text": "Setup was complicated and the UI is modern. Great value for money.",
+      "sentiment": 0.564,
+      "stars": 4,
+      "date": "2024-12-21",
+      "topic": 3,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 356,
+      "text": "Battery drains slowly. Great value for money. Overall exceptional battery.",
+      "sentiment": 1.0,
+      "stars": 5,
+      "date": "2024-05-25",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 357,
+      "text": "Packaging could be better. Would definitely recommend. But product was fine.",
+      "sentiment": 0.206,
+      "stars": 3,
+      "date": "2024-01-17",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 358,
+      "text": "Customer support was terrible. The agent was helpful. Exceeded expectations.",
+      "sentiment": -0.235,
+      "stars": 3,
+      "date": "2024-02-09",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 359,
+      "text": "I am disappointed with the battery. It drains overnight. Disappointed overall.",
+      "sentiment": 0.32,
+      "stars": 4,
+      "date": "2024-06-01",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 360,
+      "text": "Battery drains impressively slow. Would definitely recommend. Overall poor battery.",
+      "sentiment": 0.106,
+      "stars": 3,
+      "date": "2024-12-24",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 361,
+      "text": "The customer service team provided no help. Exceeded expectations. Overall helpful experience.",
+      "sentiment": 0.84,
+      "stars": 5,
+      "date": "2024-05-24",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 362,
+      "text": "Quality exceeded my expectations. Great value for money. Feels plasticky and durable.",
+      "sentiment": 0.739,
+      "stars": 4,
+      "date": "2024-09-02",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 363,
+      "text": "The battery performance is outstanding. 8 hours of usage before recharging. Not worth the price.",
+      "sentiment": 1.0,
+      "stars": 5,
+      "date": "2024-06-20",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 364,
+      "text": "The box and packaging felt elegant. Mixed feelings about this. Product was damaged.",
+      "sentiment": 0.805,
+      "stars": 5,
+      "date": "2024-09-01",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 365,
+      "text": "Battery drains slowly. Disappointed overall. Overall outstanding battery.",
+      "sentiment": 0.794,
+      "stars": 5,
+      "date": "2024-12-01",
+      "topic": 0,
+      "topic_true": "battery"
+    },
+    {
+      "id": 366,
+      "text": "Packaging was eco-friendly. Everything arrived slightly dented. Would definitely recommend.",
+      "sentiment": 0.558,
+      "stars": 4,
+      "date": "2024-05-04",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 367,
+      "text": "Shipping took 2 weeks which was impressive. Exceeded expectations.",
+      "sentiment": 0.151,
+      "stars": 3,
+      "date": "2024-05-20",
+      "topic": 1,
+      "topic_true": "delivery"
+    },
+    {
+      "id": 368,
+      "text": "Processing speed is slow. Multitasking is smooth. Will order again.",
+      "sentiment": 0.186,
+      "stars": 3,
+      "date": "2024-03-10",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 369,
+      "text": "Speed is responsive. Exceeded expectations. Runs web browsing without any issues.",
+      "sentiment": 0.798,
+      "stars": 5,
+      "date": "2024-09-11",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 370,
+      "text": "The customer service team kept me waiting. Average experience overall. Overall slow experience.",
+      "sentiment": -0.364,
+      "stars": 2,
+      "date": "2024-11-25",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 371,
+      "text": "Packaging could be better. Would definitely recommend. But product was fine.",
+      "sentiment": 0.278,
+      "stars": 4,
+      "date": "2024-07-21",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 372,
+      "text": "The processor performs sluggish. video editing runs smoothly. Would definitely recommend.",
+      "sentiment": 0.024,
+      "stars": 3,
+      "date": "2024-08-08",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 373,
+      "text": "The battery performance is average. all day of usage before recharging. Will not buy again.",
+      "sentiment": 0.105,
+      "stars": 3,
+      "date": "2024-10-26",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 374,
+      "text": "Performance is laggy. The device handles video editing with occasional lag. Great value for money.",
+      "sentiment": -0.624,
+      "stars": 2,
+      "date": "2024-06-10",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 375,
+      "text": "The box and packaging felt eco-friendly. Disappointed overall. Product was slightly dented.",
+      "sentiment": 0.589,
+      "stars": 4,
+      "date": "2024-11-19",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 376,
+      "text": "Had an issue and the support team was unhelpful. Will order again.",
+      "sentiment": 0.116,
+      "stars": 3,
+      "date": "2024-07-11",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 377,
+      "text": "The customer service team went above and beyond. Mixed feelings about this. Overall slow experience.",
+      "sentiment": -0.436,
+      "stars": 2,
+      "date": "2024-10-17",
+      "topic": 0,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 378,
+      "text": "Packaging could be eco-friendlier. Not worth the price. But product was fine.",
+      "sentiment": -0.314,
+      "stars": 2,
+      "date": "2024-04-17",
+      "topic": 2,
+      "topic_true": "packaging"
+    },
+    {
+      "id": 379,
+      "text": "Speed is slow. Great value for money. Runs gaming without any issues.",
+      "sentiment": -0.539,
+      "stars": 2,
+      "date": "2024-12-23",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 380,
+      "text": "The cost is affordable. One star warning to others. Worth every penny? Absolutely.",
+      "sentiment": 0.681,
+      "stars": 4,
+      "date": "2024-02-08",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 381,
+      "text": "Processing speed is sluggish. Multitasking is seamless. Great value for money.",
+      "sentiment": -0.851,
+      "stars": 1,
+      "date": "2024-12-15",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 382,
+      "text": "Customer support was exceptional. The agent was dismissive. Will order again.",
+      "sentiment": 1.0,
+      "stars": 5,
+      "date": "2024-06-19",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 383,
+      "text": "Speed is blazing fast. Average experience overall. Runs photo editing without any issues.",
+      "sentiment": 0.868,
+      "stars": 5,
+      "date": "2024-04-02",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 384,
+      "text": "Had an issue and the support team was exceptional. Disappointed overall.",
+      "sentiment": 0.936,
+      "stars": 5,
+      "date": "2024-09-11",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 385,
+      "text": "Performance is blazing fast. The device handles multitasking with occasional lag. Highly satisfied.",
+      "sentiment": 0.81,
+      "stars": 5,
+      "date": "2024-07-06",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 386,
+      "text": "Setup was easy and the UI is beautiful. Mixed feelings about this.",
+      "sentiment": 0.851,
+      "stars": 5,
+      "date": "2024-03-19",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 387,
+      "text": "Setup was confusing and the UI is ugly. Will not buy again.",
+      "sentiment": -0.876,
+      "stars": 1,
+      "date": "2024-10-27",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 388,
+      "text": "Speed is snappy. Mixed feelings about this. Runs photo editing without any issues.",
+      "sentiment": 0.715,
+      "stars": 4,
+      "date": "2024-04-28",
+      "topic": 7,
+      "topic_true": "performance"
+    },
+    {
+      "id": 389,
+      "text": "Quality exceeded my expectations. Disappointed overall. Feels solid and durable.",
+      "sentiment": 0.711,
+      "stars": 4,
+      "date": "2024-12-08",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 390,
+      "text": "I am happy with the battery. It lasts all day. Will order again.",
+      "sentiment": 0.108,
+      "stars": 3,
+      "date": "2024-05-02",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 391,
+      "text": "At this price point, the value is excellent. Exceeded expectations.",
+      "sentiment": 0.086,
+      "stars": 3,
+      "date": "2024-12-27",
+      "topic": 3,
+      "topic_true": "price"
+    },
+    {
+      "id": 392,
+      "text": "Build quality is solid. The materials feel high-end. One star warning to others.",
+      "sentiment": 0.657,
+      "stars": 4,
+      "date": "2024-04-07",
+      "topic": 1,
+      "topic_true": "quality"
+    },
+    {
+      "id": 393,
+      "text": "Customer support was helpful. The agent was helpful. Five stars from me.",
+      "sentiment": 0.821,
+      "stars": 5,
+      "date": "2024-11-12",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 394,
+      "text": "Customer support was slow. The agent was clueless. Mixed feelings about this.",
+      "sentiment": -0.47,
+      "stars": 2,
+      "date": "2024-03-09",
+      "topic": 6,
+      "topic_true": "customer_service"
+    },
+    {
+      "id": 395,
+      "text": "I am impressed with the battery. It dies within hours. Highly satisfied.",
+      "sentiment": -0.148,
+      "stars": 3,
+      "date": "2024-08-18",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 396,
+      "text": "Setup was tedious and the UI is confusing. Disappointed overall.",
+      "sentiment": -0.728,
+      "stars": 2,
+      "date": "2024-08-03",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 397,
+      "text": "The battery performance is exceptional. 2 hours of usage before recharging. Average experience overall.",
+      "sentiment": 0.618,
+      "stars": 4,
+      "date": "2024-03-14",
+      "topic": 5,
+      "topic_true": "battery"
+    },
+    {
+      "id": 398,
+      "text": "The app interface is clean. Navigation is complicated. Disappointed overall.",
+      "sentiment": 0.495,
+      "stars": 4,
+      "date": "2024-12-07",
+      "topic": 0,
+      "topic_true": "ui_ux"
+    },
+    {
+      "id": 399,
+      "text": "Shipping took overnight which was too long. Great value for money.",
+      "sentiment": 0.275,
+      "stars": 4,
+      "date": "2024-02-15",
+      "topic": 3,
+      "topic_true": "delivery"
+    }
+  ],
+  "nmf_topics": [
+    {
+      "id": 0,
+      "label": "\ud83d\ude9a Delivery & Shipping",
+      "top_words": [
+        "overall",
+        "disappointed",
+        "experience",
+        "average",
+        "interface",
+        "drains",
+        "battery",
+        "service",
+        "shipping",
+        "took",
+        "customer",
+        "works"
+      ],
+      "doc_count": 79,
+      "avg_sentiment": 0.17,
+      "importance_score": 92.41,
+      "coherence": -1.6751
+    },
+    {
+      "id": 1,
+      "label": "\ud83d\udd0b Battery & Power",
+      "top_words": [
+        "expectations",
+        "exceeded",
+        "quality",
+        "durable",
+        "feels",
+        "plasticky",
+        "cheap",
+        "solid",
+        "money",
+        "high",
+        "end",
+        "materials"
+      ],
+      "doc_count": 55,
+      "avg_sentiment": 0.149,
+      "importance_score": 63.18,
+      "coherence": -0.9326
+    },
+    {
+      "id": 2,
+      "label": "\u2b50 Build Quality",
+      "top_words": [
+        "packaging",
+        "fine",
+        "could",
+        "eco",
+        "friendly",
+        "minimal",
+        "better",
+        "recommend",
+        "felt",
+        "box",
+        "approach",
+        "loved"
+      ],
+      "doc_count": 54,
+      "avg_sentiment": 0.334,
+      "importance_score": 72.03,
+      "coherence": -1.3573
+    },
+    {
+      "id": 3,
+      "label": "\ud83c\udfa7 Customer Service",
+      "top_words": [
+        "value",
+        "worth",
+        "price",
+        "cost",
+        "every",
+        "penny",
+        "point",
+        "money",
+        "reasonable",
+        "way",
+        "excellent",
+        "definitely"
+      ],
+      "doc_count": 58,
+      "avg_sentiment": 0.358,
+      "importance_score": 78.75,
+      "coherence": -1.2245
+    },
+    {
+      "id": 4,
+      "label": "\ud83d\udcb0 Price & Value",
+      "top_words": [
+        "package",
+        "delivery",
+        "arrived",
+        "quickly",
+        "experience",
+        "late",
+        "two",
+        "early",
+        "highly",
+        "satisfied",
+        "days",
+        "fast"
+      ],
+      "doc_count": 30,
+      "avg_sentiment": 0.443,
+      "importance_score": 43.29,
+      "coherence": -1.1738
+    },
+    {
+      "id": 5,
+      "label": "\ud83d\udcf1 UI & Design",
+      "top_words": [
+        "battery",
+        "hours",
+        "usage",
+        "recharging",
+        "performance",
+        "lasts",
+        "terrible",
+        "life",
+        "single",
+        "charge",
+        "decent",
+        "drains"
+      ],
+      "doc_count": 38,
+      "avg_sentiment": -0.06,
+      "importance_score": 35.74,
+      "coherence": -0.8294
+    },
+    {
+      "id": 6,
+      "label": "\u26a1 Performance",
+      "top_words": [
+        "support",
+        "issue",
+        "team",
+        "reached",
+        "customer",
+        "agent",
+        "resolved",
+        "quickly",
+        "five",
+        "stars",
+        "exceptional",
+        "helpful"
+      ],
+      "doc_count": 41,
+      "avg_sentiment": 0.397,
+      "importance_score": 57.27,
+      "coherence": -1.4941
+    },
+    {
+      "id": 7,
+      "label": "\ud83d\udce6 Packaging",
+      "top_words": [
+        "speed",
+        "runs",
+        "issues",
+        "without",
+        "any",
+        "multitasking",
+        "editing",
+        "snappy",
+        "smooth",
+        "photo",
+        "processing",
+        "web"
+      ],
+      "doc_count": 45,
+      "avg_sentiment": 0.372,
+      "importance_score": 61.73,
+      "coherence": -0.6649
+    }
+  ],
+  "lda_topics": [
+    {
+      "id": 0,
+      "label": "\ud83d\ude9a Delivery & Shipping",
+      "top_words": [
+        "battery",
+        "price",
+        "hours",
+        "value",
+        "worth",
+        "terrible",
+        "performance",
+        "money",
+        "usage",
+        "recharging",
+        "lasts",
+        "point"
+      ],
+      "doc_count": 49,
+      "avg_sentiment": 0.078,
+      "importance_score": 52.82,
+      "coherence": -1.5233
+    },
+    {
+      "id": 1,
+      "label": "\ud83d\udd0b Battery & Power",
+      "top_words": [
+        "customer",
+        "overall",
+        "worth",
+        "experience",
+        "cost",
+        "penny",
+        "every",
+        "agent",
+        "products",
+        "similar",
+        "compared",
+        "found"
+      ],
+      "doc_count": 52,
+      "avg_sentiment": 0.283,
+      "importance_score": 66.7,
+      "coherence": -1.8803
+    },
+    {
+      "id": 2,
+      "label": "\u2b50 Build Quality",
+      "top_words": [
+        "overall",
+        "disappointed",
+        "battery",
+        "quality",
+        "materials",
+        "experience",
+        "drains",
+        "average",
+        "premium",
+        "works",
+        "construction",
+        "user"
+      ],
+      "doc_count": 60,
+      "avg_sentiment": 0.194,
+      "importance_score": 71.64,
+      "coherence": -1.8849
+    },
+    {
+      "id": 3,
+      "label": "\ud83c\udfa7 Customer Service",
+      "top_words": [
+        "delivery",
+        "arrived",
+        "package",
+        "runs",
+        "experience",
+        "issues",
+        "without",
+        "speed",
+        "any",
+        "editing",
+        "overall",
+        "smooth"
+      ],
+      "doc_count": 61,
+      "avg_sentiment": 0.444,
+      "importance_score": 88.07,
+      "coherence": -1.6105
+    },
+    {
+      "id": 4,
+      "label": "\ud83d\udcb0 Price & Value",
+      "top_words": [
+        "support",
+        "star",
+        "warning",
+        "others",
+        "five",
+        "issue",
+        "stars",
+        "reached",
+        "team",
+        "quickly",
+        "resolved",
+        "exceptional"
+      ],
+      "doc_count": 34,
+      "avg_sentiment": 0.386,
+      "importance_score": 47.12,
+      "coherence": -1.7006
+    },
+    {
+      "id": 5,
+      "label": "\ud83d\udcf1 UI & Design",
+      "top_words": [
+        "packaging",
+        "eco",
+        "fine",
+        "could",
+        "friendly",
+        "price",
+        "worth",
+        "took",
+        "box",
+        "shipping",
+        "felt",
+        "arrived"
+      ],
+      "doc_count": 67,
+      "avg_sentiment": 0.274,
+      "importance_score": 85.39,
+      "coherence": -1.7394
+    },
+    {
+      "id": 6,
+      "label": "\u26a1 Performance",
+      "top_words": [
+        "definitely",
+        "recommend",
+        "mixed",
+        "feelings",
+        "satisfied",
+        "highly",
+        "setup",
+        "interface",
+        "clean",
+        "intuitive",
+        "app",
+        "cluttered"
+      ],
+      "doc_count": 31,
+      "avg_sentiment": 0.138,
+      "importance_score": 35.28,
+      "coherence": -1.9601
+    },
+    {
+      "id": 7,
+      "label": "\ud83d\udce6 Packaging",
+      "top_words": [
+        "expectations",
+        "exceeded",
+        "quality",
+        "feels",
+        "durable",
+        "money",
+        "multitasking",
+        "value",
+        "processing",
+        "laggy",
+        "speed",
+        "device"
+      ],
+      "doc_count": 46,
+      "avg_sentiment": 0.247,
+      "importance_score": 57.38,
+      "coherence": -1.5709
+    }
+  ],
+  "kmeans_topics": [
+    {
+      "id": 0,
+      "label": "\ud83d\ude9a Delivery & Shipping",
+      "top_words": [
+        "delivery",
+        "arrived",
+        "package",
+        "experience",
+        "quickly",
+        "overall",
+        "late",
+        "days",
+        "two",
+        "schedule",
+        "ahead",
+        "outstanding"
+      ],
+      "doc_count": 30,
+      "avg_sentiment": 0.443,
+      "importance_score": 43.29,
+      "coherence": -0.8348
+    },
+    {
+      "id": 1,
+      "label": "\ud83d\udd0b Battery & Power",
+      "top_words": [
+        "packaging",
+        "worth",
+        "price",
+        "value",
+        "eco",
+        "definitely",
+        "friendly",
+        "fine",
+        "interface",
+        "could",
+        "overall",
+        "recommend"
+      ],
+      "doc_count": 132,
+      "avg_sentiment": 0.343,
+      "importance_score": 177.27,
+      "coherence": -1.6459
+    },
+    {
+      "id": 2,
+      "label": "\u2b50 Build Quality",
+      "top_words": [
+        "speed",
+        "runs",
+        "multitasking",
+        "issues",
+        "without",
+        "any",
+        "smooth",
+        "snappy",
+        "processing",
+        "editing",
+        "performs",
+        "smoothly"
+      ],
+      "doc_count": 44,
+      "avg_sentiment": 0.344,
+      "importance_score": 59.12,
+      "coherence": -0.906
+    },
+    {
+      "id": 3,
+      "label": "\ud83c\udfa7 Customer Service",
+      "top_words": [
+        "quality",
+        "materials",
+        "support",
+        "reached",
+        "issue",
+        "construction",
+        "craftsmanship",
+        "premium",
+        "build",
+        "feel",
+        "quickly",
+        "solid"
+      ],
+      "doc_count": 41,
+      "avg_sentiment": 0.232,
+      "importance_score": 50.5,
+      "coherence": -1.7544
+    },
+    {
+      "id": 4,
+      "label": "\ud83d\udcb0 Price & Value",
+      "top_words": [
+        "support",
+        "customer",
+        "team",
+        "overall",
+        "issue",
+        "agent",
+        "experience",
+        "service",
+        "helpful",
+        "exceptional",
+        "slow",
+        "stars"
+      ],
+      "doc_count": 37,
+      "avg_sentiment": 0.344,
+      "importance_score": 49.73,
+      "coherence": -1.2647
+    },
+    {
+      "id": 5,
+      "label": "\ud83d\udcf1 UI & Design",
+      "top_words": [
+        "battery",
+        "hours",
+        "overall",
+        "drains",
+        "usage",
+        "recharging",
+        "performance",
+        "lasts",
+        "disappointed",
+        "terrible",
+        "charge",
+        "life"
+      ],
+      "doc_count": 48,
+      "avg_sentiment": 0.014,
+      "importance_score": 48.65,
+      "coherence": -1.3824
+    },
+    {
+      "id": 6,
+      "label": "\u26a1 Performance",
+      "top_words": [
+        "five",
+        "stars",
+        "quality",
+        "device",
+        "laggy",
+        "performance",
+        "handles",
+        "packaging",
+        "editing",
+        "occasional",
+        "video",
+        "blazing"
+      ],
+      "doc_count": 18,
+      "avg_sentiment": 0.082,
+      "importance_score": 19.48,
+      "coherence": -1.7179
+    },
+    {
+      "id": 7,
+      "label": "\ud83d\udce6 Packaging",
+      "top_words": [
+        "expectations",
+        "exceeded",
+        "quality",
+        "feels",
+        "durable",
+        "took",
+        "shipping",
+        "value",
+        "money",
+        "days",
+        "overall",
+        "plasticky"
+      ],
+      "doc_count": 50,
+      "avg_sentiment": 0.127,
+      "importance_score": 56.37,
+      "coherence": -1.5007
+    }
+  ]
+}
